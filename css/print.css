@@ -1,0 +1,52 @@
+/* Print: receipts and any page printed from the browser. Loaded with media="print". */
+
+.site-header,
+.skip-link,
+.banners,
+.toasts,
+.page-actions,
+.no-print,
+.btn {
+  display: none !important;
+}
+
+body {
+  background: #fff;
+  color: #000;
+  font-size: 11pt;
+}
+
+main {
+  max-width: none;
+  padding: 0;
+}
+
+.card,
+.table-wrap {
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+
+.receipt {
+  max-width: none;
+}
+
+th,
+td {
+  border-color: #000;
+}
+
+thead th {
+  background: none;
+}
+
+a {
+  color: #000;
+  text-decoration: none;
+}
+
+.badge {
+  background: none !important;
+  color: #000 !important;
+}

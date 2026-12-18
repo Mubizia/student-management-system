@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Self-test – SMIT Student Management (developer)</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <style>
+    .pass { color: var(--color-success); }
+    .fail { color: var(--color-danger); font-weight: 700; }
+    #results li { font-family: var(--font-mono); font-size: 0.875rem; }
+  </style>
+  <script type="module" src="selftest.js"></script>
+</head>
+<body>
+  <main id="main">
+    <h1>Developer self-test</h1>
+    <p class="muted">Runs against an in-memory store. Your real data is not read or changed.</p>
+    <p id="summary" role="status" class="notice">Running…</p>
+    <ol id="results"></ol>
+  </main>
+</body>
+</html>

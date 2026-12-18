@@ -1,0 +1,18 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Logs and local environment
+*.log
+.env*
+
+# Exported backups (contain student data)
+smit-backup-*.json
+
+# Local files
+.claude/launch.json
+*.lnk
